@@ -32,7 +32,7 @@ function Navbar() {
             ))}
           </div>
           {personal.resumeUrl ? (
-            <a className="button button--small button--outline" href={personal.resumeUrl} download>
+            <a className="button button--small button--outline" href={personal.resumeUrl} download = "Shyamujee_Yadav_Resume.pdf">
               <Download size={15} /> Resume
             </a>
           ) : (
